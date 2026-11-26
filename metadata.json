@@ -1,0 +1,9 @@
+{
+  "name": "Remix Gemini DubStudio",
+  "description": "An AI-powered video dubbing application that transcribes, translates, and generates high-quality dubbed audio for your videos using Gemini\u0027s latest multimodal and TTS models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
